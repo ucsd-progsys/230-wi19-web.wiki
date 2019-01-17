@@ -1,7 +1,6 @@
 ## Scribe Signup Sheet
 
-[At this link]
-(https://docs.google.com/spreadsheets/d/15hCev3pRBLSTmulnmjcNqNOmR5WJQhPxLY3zeZAvmyo/edit?usp=sharing)
+[At this link](https://docs.google.com/spreadsheets/d/15hCev3pRBLSTmulnmjcNqNOmR5WJQhPxLY3zeZAvmyo/edit?usp=sharing)
 
  
 
