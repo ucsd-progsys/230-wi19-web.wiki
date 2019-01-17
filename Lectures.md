@@ -1,3 +1,10 @@
+## Scribe Signup Sheet
+
+[At this link]
+(https://docs.google.com/spreadsheets/d/15hCev3pRBLSTmulnmjcNqNOmR5WJQhPxLY3zeZAvmyo/edit?usp=sharing)
+
+ 
+
 ## Text
 
 There is **no text** for CSE 230, but we will be basing much of the material on:
