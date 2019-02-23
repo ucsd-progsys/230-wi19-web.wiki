@@ -8,3 +8,4 @@ All announcements are on [on Piazza](https://piazza.com/class/jqk23zupq7a62c)
 - [HW2](https://classroom.github.com/a/qcYaxHeJ) due 2/1
 - [HW3](https://classroom.github.com/a/VW5sqKmL) due 2/11
 - [HW4](https://classroom.github.com/a/BiyzylSq) due 2/20
+- [HW5](https://classroom.github.com/a/4LWQx956) due 3/3
